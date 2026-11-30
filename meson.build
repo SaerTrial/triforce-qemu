@@ -3635,6 +3635,7 @@ subdir('tcg')
 subdir('fpu')
 subdir('accel')
 subdir('plugins')
+subdir('hooks')     # firmware-hooks.so, which the machine loads at startup
 subdir('ebpf')
 
 common_user_inc = []
